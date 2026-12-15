@@ -1,6 +1,6 @@
 # Qwen4-35B-A3B UD-Q4_K_XL on two MI25s
 
-Ruby gfx900 speed test for Qwen4-35B-A3B UD-Q4_K_XL on two 16 GB Instinct MI25s.
+Ruby gfx900 speed test for Qwen4-35B-A3B UD-Q4_K_XL on two 16 GB Instinct MI25s (WX9100 vbios flashed)
 
 | | |
 |---|---|
